@@ -1,0 +1,16 @@
+{
+  "name": "tech-bil-arabi",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-pages.mjs",
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy public --project-name tech-bil-arabi",
+    "check": "node scripts/selfcheck.mjs",
+    "setup-db": "node scripts/configure-db.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

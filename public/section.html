@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#11120f"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/styles.css?v=20261214-repair">
+<title>الأخبار — تك بالعربي</title>
+<meta name="description" id="sectionDescription" content="آخر أخبار التقنية بالعربية من مصر والمنطقة والعالم، بموجزات ومصادر واضحة.">
+<link rel="canonical" id="sectionCanonical" href="https://tech-bil-arabi.pages.dev/section?category=all">
+<meta property="og:type" content="website"><meta property="og:site_name" content="تك بالعربي"><meta property="og:locale" content="ar_AR"><meta property="og:title" content="أحدث الأخبار — تك بالعربي"><meta property="og:description" content="تغطية عربية للتقنية من مصادرها: الذكاء الاصطناعي والأجهزة والألعاب ومصر والمنطقة والعالم."><meta property="og:url" content="https://tech-bil-arabi.pages.dev/section?category=all"><meta property="og:image" content="https://tech-bil-arabi.pages.dev/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="تك بالعربي — أخبار التقنية بالعربية"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="أحدث الأخبار — تك بالعربي"><meta name="twitter:description" content="تغطية عربية للتقنية من مصادرها: الذكاء الاصطناعي والأجهزة والألعاب ومصر والمنطقة والعالم."><meta name="twitter:image" content="https://tech-bil-arabi.pages.dev/og.png">
+</head>
+<body>
+<div class="top-strip"><span class="live-pulse" aria-hidden="true"></span><span>نبض التقنية</span><span class="today-date" id="todayDate"></span><span class="strip-edition">القاهرة · المنطقة · العالم</span></div>
+<header class="masthead">
+  <button class="menu-button" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNav">☰</button>
+  <a href="/" class="wordmark" aria-label="تك بالعربي — الصفحة الرئيسية"><span class="wordmark-ar">تك</span><span class="wordmark-sub">بالعربي</span></a>
+  <nav class="main-nav" id="mainNav" aria-label="الأقسام"><a href="/section?category=all" data-nav="all">الأحدث</a><a href="/section?category=ai" data-nav="ai">ذكاء اصطناعي</a><a href="/section?category=devices" data-nav="devices">أجهزة</a><a href="/section?category=gaming" data-nav="gaming">ألعاب</a><a href="/section?category=regional" data-nav="regional">مصر والمنطقة</a><a href="/section?category=world" data-nav="world">حول العالم</a></nav>
+  <div class="masthead-tools"><button class="search-button" id="searchToggle" type="button" aria-label="بحث" aria-expanded="false" aria-controls="searchBox">⌕</button><button class="ask-button" id="openAssistant" type="button" aria-controls="chatPanel" aria-expanded="false"><span aria-hidden="true">✳</span> اسأل تك</button></div>
+</header>
+<main class="section-page page-width">
+  <a class="article-back" href="/">← الرئيسية</a>
+  <header class="section-page-heading"><span class="section-overline">تك بالعربي · <span id="sectionEyebrow">آخر التغطيات</span></span><h1 id="sectionTitle">أحدث الأخبار</h1><p id="sectionIntro">تغطية عربية للتقنية من مصادرها.</p></header>
+  <div class="section-toolbar"><label class="section-search"><span aria-hidden="true">⌕</span> <input type="search" id="sectionSearch" placeholder="ابحث داخل القسم…" aria-label="ابحث داخل القسم"></label><span id="sectionCount">جاري تحميل الأخبار…</span><button id="sectionRefresh" class="refresh-button" type="button">↻ تحديث</button></div>
+  <div class="section-story-grid" id="sectionStories"></div>
+  <div class="no-results" id="sectionEmpty" hidden>لا توجد أخبار مطابقة حاليًا. جرّب البحث لاحقًا.</div>
+  <p class="feed-credit">العناوين والموجزات من مصادرها، مع رابط واضح للمصدر الأصلي.</p>
+</main>
+<footer class="footer">
+  <div class="page-width footer-inner">
+    <a href="/" class="footer-wordmark">تك <span>بالعربي</span></a>
+    <p>أخبار التقنية ببساطة، من المنطقة والعالم.</p>
+    <nav class="footer-links" aria-label="روابط الموقع"><a href="/about">عن الموقع</a><a href="/privacy">الخصوصية</a><a href="/terms">شروط الاستخدام</a><a href="/section?category=all">كل الأخبار</a></nav>
+  </div>
+  <div class="page-width footer-last"><span>© <span id="year"></span> محمد أيمن عبد التواب — تك بالعربي. جميع الحقوق محفوظة.</span><span>كل خبر له مصدر.</span></div>
+</footer>
+<button class="floating-ask" id="floatingAssistant" type="button" aria-label="اسأل تك" aria-controls="chatPanel" aria-expanded="false"><span aria-hidden="true">✳</span> <span class="floating-ask-label">اسأل تك</span></button>
+<div class="chat-shade" id="chatBackdrop" hidden></div>
+<aside class="chat-panel" id="chatPanel" role="dialog" aria-modal="true" aria-labelledby="chatPanelTitle" aria-hidden="true" inert>
+  <div class="chat-header"><div class="chat-icon" aria-hidden="true">✳</div><div><b id="chatPanelTitle">مساعد تك</b><span><i aria-hidden="true"></i> جاهز لأسئلتك</span></div><button id="closeAssistant" type="button" aria-label="إغلاق">×</button></div>
+  <div class="chat-intro">اسألني عن أخبار القسم أو أي مصطلح تقني.</div>
+  <div class="chat-messages" id="chatMessages"><div class="message assistant-message">أهلًا بيك! أقدر أشرح الأخبار وأعرض روابط مصادرها.</div><div class="suggestions"><button type="button">لخصلي أخبار القسم</button><button type="button">إيه معنى الذكاء الاصطناعي التوليدي؟</button></div></div>
+  <form class="chat-form" id="chatForm"><textarea id="chatInput" rows="1" maxlength="1200" placeholder="اكتب سؤالك…" aria-label="سؤالك للمساعد"></textarea><button type="submit" aria-label="إرسال">↑</button><small>المعلومات الخبرية مرتبطة بالمصادر المعروضة.</small></form>
+</aside>
+<dialog class="link-preview-dialog" id="linkPreview"><button class="preview-close" id="closePreview" type="button" aria-label="إغلاق">×</button><div id="previewContent"></div></dialog>
+<script src="/site.js?v=20261214-repair" defer></script>
+<script src="/section.js?v=20261214-repair" defer></script>
+</body>
+</html>

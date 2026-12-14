@@ -1,0 +1,22 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "tech-bil-arabi",
+	"compatibility_date": "2026-11-10",
+	"pages_build_output_dir": "./public",
+	"ai": {
+		"binding": "AI"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "tech-bil-arabi-db",
+			"database_id": "728c2107-6ec1-41d0-a71d-77249ba8bdd2"
+		}
+	],
+	"r2_buckets": [
+  {
+    "binding": "IMAGES",
+    "bucket_name": "tech-bil-arabi-images"
+  }
+]
+}
